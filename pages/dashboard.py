@@ -75,7 +75,7 @@ def render_dashboard():
         section_header("Content Type Distribution", "")
         labels = ["Text", "Image", "Document"]
         values = [stats["texts"], stats["images"], stats["docs"]]
-        fig = make_donut_chart(labels, values, colors=["#3B82F6", "#06B6D4", "#10B981"])
+        fig = make_donut_chart(labels, values)
         if fig:
             st.plotly_chart(fig, use_container_width=True)
         else:
